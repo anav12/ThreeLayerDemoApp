@@ -20,6 +20,8 @@ namespace BusinessLogicLayer
         // List all employees
         public async Task<IEnumerable<Employee>> GetEmployeesAsync()
         {
+            System.Console.WriteLine("Retrieving employees");
+
             return await _employeeRepository.GetEmployeesAsync();
         }
 
