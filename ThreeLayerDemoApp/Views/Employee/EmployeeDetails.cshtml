@@ -1,0 +1,22 @@
+@model DataAccessLayer.Entities.Employee
+
+<h2>Employee Details</h2>
+
+<div>
+    <p><strong>ID:</strong> @Model.Id</p>
+
+    <p><strong>First Name:</strong> @Model.FirstName</p>
+
+    <p><strong>Last Name:</strong> @Model.LastName</p>
+
+    <p><strong>Position:</strong> @Model.Position</p>
+
+    <p><strong>Salary:</strong> @Model.Salary</p>
+</div>
+
+<a asp-action="EditEmployee"
+   asp-route-id="@Model.Id"
+   class="btn btn-primary">Edit</a>
+
+<a asp-action="Index"
+   class="btn btn-secondary">Back to List</a>
